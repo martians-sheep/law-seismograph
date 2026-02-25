@@ -1,0 +1,9 @@
+name = "law-seismograph"
+main = "src/index.ts"
+compatibility_date = "2024-12-01"
+
+[triggers]
+crons = ["0 21 * * *"]  # JST 06:00
+
+[vars]
+ENVIRONMENT = "production"

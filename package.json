@@ -1,0 +1,32 @@
+{
+  "name": "law-seismograph",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/martians-sheep/law-seismograph.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/martians-sheep/law-seismograph/issues"
+  },
+  "homepage": "https://github.com/martians-sheep/law-seismograph#readme",
+  "dependencies": {
+    "@libsql/client": "^0.17.0",
+    "hono": "^4.12.2"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-pool-workers": "^0.12.16",
+    "@cloudflare/workers-types": "^4.20260303.0",
+    "typescript": "^5.9.3",
+    "vitest": "~3.2.0",
+    "wrangler": "^4.68.0"
+  }
+}
