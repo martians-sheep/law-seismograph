@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.wrangler/
+
+# Environment / Secrets
+.env
+.env.*
+.dev.vars
+
+# TypeScript
+*.tsbuildinfo
+
+# Test
+coverage/
+
+# OS
+.DS_Store
+
+# Editor
+*.swp
+*.swo
